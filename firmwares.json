@@ -11,5 +11,22 @@
     "dir": "firmwares/ai_voice_s3",
     "manifest": "firmwares/ai_voice_s3/manifest.json",
     "default": true
+  },
+  {
+    "id": "play_youtube",
+    "name": "Play YouTube",
+    "subtitle": "ESP32-S3 2.8-inch Capacitive Touch",
+    "icon": "🎵",
+    "chip": "ESP32-S3",
+    "badge": "CỘNG ĐỒNG",
+    "desc": "Nghe nhạc YouTube qua Gemini, xem giờ và ngày tháng, cài Wi-Fi trên màn hình hoặc mở trang cấu hình Gemini bằng QR. Vào AI Voice hoặc nói “Sophia” để trò chuyện. Bạn cần Gemini API key của riêng mình.",
+    "notice": "Board dùng flash 16 MB. AI Voice và lệnh mở nhạc hết hạn lúc 23:59:59 ngày 30/11/2026 (giờ Việt Nam).",
+    "auto_flash_info": "Tự chọn và nạp đủ bootloader, bảng phân vùng, ứng dụng và mô hình Sophia.",
+    "image": "assets/play-youtube-board.jpg",
+    "image_alt": "ESP32-S3 2.8-inch Capacitive Touch đang phát nhạc YouTube",
+    "download": "firmwares/play_youtube/play-youtube-community-full.bin",
+    "dir": "firmwares/play_youtube",
+    "manifest": "firmwares/play_youtube/manifest.json",
+    "erase_before_flash": false
   }
 ]

@@ -2456,10 +2456,10 @@
                   <strong>Cắm cáp USB Type-C:</strong> Nối bo mạch ESP32-S3 vào cổng USB máy tính.
                 </li>
                 <li class="step-item">
-                  <strong>Chọn loại firmware:</strong> Nhấn chọn firmware bạn muốn nạp bên dưới (mặc định đã chọn <em>AI Voice - Esp32s3</em>).
+                  <strong>Chọn loại firmware:</strong> Chọn đúng bản dành cho bo mạch của bạn.
                 </li>
                 <li class="step-item">
-                  <strong>Bấm nạp tự động:</strong> Nhấn <em>"⚡ Kết Nối & Nạp Firmware"</em> và chọn cổng COM. Hệ thống tự động xóa sạch Flash cũ (Erase) và nạp toàn bộ chương trình vào chip!
+                  <strong>Bấm nạp tự động:</strong> Nhấn <em>"⚡ Kết Nối & Nạp Firmware"</em> và chọn cổng USB. Firmware đang chạy trên bo mạch sẽ được thay thế.
                 </li>
               </ol>
 
@@ -2486,6 +2486,13 @@
                   <p id="extFwDescText" style="color: #cbd5e1; font-size: 0.9rem; line-height: 1.6; margin-bottom: 8px;">
                     Trợ lý giọng nói thông minh AI tích hợp Google Gemini Live WebSocket hai chiều, Micro I2S, Loa khuếch đại MAX98357A, Wake Word nhận diện tiếng Việt.
                   </p>
+                  <img id="extFwImage" width="640" height="480" loading="lazy" alt="" hidden
+                    style="width:100%; height:auto; border-radius:var(--radius-sm); margin-bottom:8px;">
+                  <p id="extFwNotice" hidden style="font-size:0.85rem; margin-bottom:8px;"></p>
+                  <p id="extFwDownloadBox" hidden style="font-size:0.85rem; margin-bottom:8px;">
+                    <a id="extFwDownload" download>Tải file .bin gộp</a> để nạp tại <code>0x0</code>.
+                    File gộp đặt lại Wi-Fi và API key đã lưu.
+                  </p>
                   <div id="extFwAutoInfo" style="font-size: 0.8rem; color: #94a3b8; line-height: 1.5;">
                     ⚡ <strong>Chế độ tối ưu sẵn:</strong> Tự động xóa sạch Flash cũ (Erase) và ghi đầy đủ: Bootloader, Partition Table, App AI Voice và Model nhận diện giọng nói (ESP-SR).
                   </div>
@@ -2494,7 +2501,7 @@
 
               <!-- Action Buttons -->
               <div class="flasher-buttons-row">
-                <button id="btnExtStartFlash" class="btn btn-flash btn-lg">
+                <button id="btnExtStartFlash" class="btn btn-flash btn-lg" disabled>
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
                   ⚡ Kết Nối & Nạp Firmware
                 </button>

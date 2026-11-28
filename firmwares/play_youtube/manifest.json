@@ -1,0 +1,61 @@
+{
+  "name": "Play YouTube · Bản cộng đồng",
+  "board": "ESP32-S3 2.8-inch Capacitive Touch",
+  "chip": "ESP32-S3",
+  "flash_mode": "dio",
+  "flash_size": "16MB",
+  "flash_freq": "80m",
+  "build_date": "2026-11-28",
+  "partitions": [
+    {
+      "id": "bootloader",
+      "name": "Bootloader",
+      "address": 0,
+      "offset": 0,
+      "file": "bootloader.bin",
+      "size": 21056,
+      "sha256": "53926037b9115bc71f5467a4ba43b4e6a81ff3de8baa0377bf244315b06b4a23",
+      "required": true,
+      "md5": "287116c2fa5b92b8644b7a44380cf302"
+    },
+    {
+      "id": "partition_table",
+      "name": "Bảng phân vùng",
+      "address": 32768,
+      "offset": 32768,
+      "file": "partition-table.bin",
+      "size": 3072,
+      "sha256": "a227d5dabfb1f396eae29c5e77eb61ee4f13f33d1e307e8f16344f3089d3c68f",
+      "required": true,
+      "md5": "c8882ed96e912dae0f07cf3e7dfac44d"
+    },
+    {
+      "id": "app",
+      "name": "Play YouTube",
+      "address": 65536,
+      "offset": 65536,
+      "file": "play-youtube-app.bin",
+      "size": 2233408,
+      "sha256": "52382805a989f4bc9b351471ae4f3f0eb430419df72084c059bc1d1f74070888",
+      "required": true,
+      "md5": "7e8b04c72dedfb673c93df22462dd8a1"
+    },
+    {
+      "id": "srmodels",
+      "name": "Mô hình wakeword Sophia",
+      "address": 3211264,
+      "offset": 3211264,
+      "file": "srmodels.bin",
+      "size": 291172,
+      "sha256": "9cdd795ea50db9277d31804423744528614d3856ce08a1df5b80140a88bbe45c",
+      "required": true,
+      "md5": "5830db8a262cf7146465c490b8cc6732"
+    }
+  ],
+  "merged": {
+    "offset": 0,
+    "file": "play-youtube-community-full.bin",
+    "size": 3502433,
+    "sha256": "92e59883bd69ed920a6902125bdee7dba8d9b4d0afa20871a4dcaa850b885b20"
+  }
+}
